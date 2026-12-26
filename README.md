@@ -32,7 +32,7 @@ I'm a founder and full-stack builder focused on fast, clean software—from nati
 
 <div align="center">
     <img src="https://skillicons.dev/icons?i=rust,ts,js,nextjs,react,tailwind,vite,docker,linux,git&theme=dark" alt="Tech stack" />
-</div>div>
+</div>
 
 ---
 
@@ -43,4 +43,4 @@ I'm a founder and full-stack builder focused on fast, clean software—from nati
       <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hidesname&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
         <br />
           <img height="165" src="https://streak-stats.demolab.com?user=hidesname&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-</div>div>
+</div>
