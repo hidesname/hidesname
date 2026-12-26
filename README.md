@@ -1,7 +1,6 @@
 <div align="center">
 
-  # Hi, I'm Sofia 👋
-
+# Hi, I'm Rayan 👋
   **Cofounder & CEO at [Oceno](https://oceno.eu/) · Builder of developer tools, modern web apps, and Linux workflows**
 
   [![Website](https://img.shields.io/badge/Oceno-oceno.eu-111827?style=for-the-badge&logo=vercel&logoColor=white)](https://oceno.eu/)
